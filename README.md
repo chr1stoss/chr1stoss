@@ -15,22 +15,25 @@
 </div>
 
 ```text
-┌──────────────────────────────────────────────────────────────┐
-│  I write software, break things, fix them, and occasionally  │
-│  start another project before the previous one is finished.  │
-└──────────────────────────────────────────────────────────────┘
+┌─                                                            ─┐
+
+   I write software, break things, fix them, and occasionally   
+   start another project before the previous one is finished    
+   
+                              1337
+└─                                                            ─┘
 ```
 
 ## `01` / about me
 
 I'm an independent developer interested in the whole process — from the first idea and architecture to implementation,
-deployment, and maintenance.
+deployment, and maintenance
 
 Most of my work revolves around backend and web development, automation, Telegram applications, Android, and desktop
 tools. I enjoy building complete products, figuring out how their parts should communicate, and solving problems that
-appear along the way.
+appear along the way
 
-I don't stick to one language or framework. The tool depends on the task.
+I don't stick to one language or framework. The tool depends on the task
 
 ## `02` / selected projects
 
@@ -38,56 +41,57 @@ I don't stick to one language or framework. The tool depends on the task.
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/chr1stoss/basalt-perfume">Basalt Perfume</a></h3>
-      <p>A platform for perfume catalogs and price-list processing. Includes a web application, Telegram integration, product search, subscriptions, administration, and a background processing worker.</p>
+      <p>A platform for perfume catalogs and price-list processing. Includes a web application, Telegram integration, product search, subscriptions, administration, and a background processing worker</p>
       <sub>PHP · Python · MySQL · JavaScript · Telegram WebApp</sub>
-      <p><a href="https://basalt-parfume.shop/">Website ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/chr1stoss/basalt-proxy-android">Basalt Proxy</a></h3>
-      <p>An Android MTProto proxy client with a Rust core, WebSocket routing, connection fallback, and a native Jetpack Compose interface.</p>
+      <p>An Android MTProto proxy client with a Rust core, WebSocket routing, connection fallback, and a native Jetpack Compose interface</p>
       <sub>Rust · Kotlin · Android · Jetpack Compose</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/chr1stoss/basalt-casino">Basalt Casino</a></h3>
-      <p>A Telegram game bot featuring several games, demo and real modes, referrals, balance management, administration, and WebApp statistics.</p>
+      <p>A Telegram game bot featuring several games, demo and real modes, referrals, balance management, administration, and WebApp statistics</p>
       <sub>Python · aiogram 3 · SQLite · Docker</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/chr1stoss/basalt-cheats">Basalt Cheats</a></h3>
-      <p>A multi-page digital storefront with product selection, modules and plans, checkout, and a Russian/English interface.</p>
+      <p>A multi-page digital storefront with product selection, modules and plans, checkout, and a Russian/English interface</p>
       <sub>PHP · MySQL · JavaScript · CSS</sub>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/chr1stoss/euphoria-skeet">Euphoria for Skeet</a></h3>
-      <p>A modular Lua script suite with core and visual modules, UI controls, configuration import/export, and FFI integrations.</p>
+      <p>A modular Lua script suite with core and visual modules, UI controls, configuration import/export, and FFI integrations</p>
       <sub>Lua · Skeet API · FFI</sub>
     </td>
   </tr>
 </table>
 
 More projects and experiments are available in my <a href="https://github.com/chr1stoss?tab=repositories">
-repositories</a>.
+repositories</a>
 
 ## `03` / technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,python,rust,kotlin,lua,cpp,js,html,css,mysql,sqlite,docker,git,github,cmake&perline=8" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=php,python,rust,kotlin,lua,cpp,js,html,css,mysql,sqlite,docker,git,github,cmake&perline=8" alt="Technologies"/>
 </p>
 
-- **Languages:** PHP, Python, Rust, Kotlin, Lua, C++, JavaScript.
-- **Web:** HTML, CSS, JavaScript, backend APIs.
-- **Databases:** MySQL, SQLite.
-- **Other:** Android, Telegram Bot API, Telegram Web Apps, Docker, CMake.
+- **Languages:** PHP, Python, Rust, Kotlin, Lua, C++, JavaScript
+- **Web:** HTML, CSS, JavaScript, backend APIs
+- **Databases:** MySQL, SQLite
+- **Other:** Android, Telegram Bot API, Telegram Web Apps, Docker, CMake
 
 ## `04` / tools I use
 
-**JetBrains** — PyCharm, WebStorm, PhpStorm, IntelliJ IDEA, YouTrack.
+**JetBrains:** PyCharm, WebStorm, PhpStorm, IntelliJ IDEA, YouTrack
 
-**Other tools** — Visual Studio, Android Studio, Git, CMake, Notepad++ (for fun, obviously).
+**Other tools:** Visual Studio, Android Studio, Git, CMake
+
+**Main tools:** Explorer, Notepad++
 
 ## `05` / GitHub
 
@@ -95,8 +99,6 @@ repositories</a>.
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=chr1stoss&show_icons=true&hide_border=true&bg_color=00000000&title_color=cccccc&text_color=999999&icon_color=aaaaaa" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chr1stoss&layout=compact&hide_border=true&bg_color=00000000&title_color=cccccc&text_color=999999" alt="Most used languages" />
 </div>
-
-*GitHub's contribution calendar is available directly on my profile.*
 
 ## `06` / contact
 
@@ -108,5 +110,5 @@ If you want to discuss a project, share an idea, or just talk about development:
 ---
 
 <div align="center">
-  <sub>少说多做 · Less talk, more building.</sub>
+  <sub>Less talk, more building</sub>
 </div>
