@@ -1,7 +1,6 @@
 <div align="center">
   <h1>chr1stoss</h1>
   <img width="736" height="414" alt="1ff97fa63676efe77de32464dd244c09" src="https://github.com/user-attachments/assets/4603402c-726f-4814-858a-1366b7bee117" />
-  <p>Independent developer · building things that solve real problems</p>
   <p>
     <a href="https://github.com/chr1stoss">
       <img src="https://img.shields.io/badge/GitHub-chr1stoss-202020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
