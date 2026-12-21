@@ -91,7 +91,7 @@ repositories</a>
 
 <div align="center">
   <p>
-    <img src="https://skillicons.dev/icons?i=pycharm,webstorm,phpstorm,clion,visualstudio,figma,&perline=4" alt="Toolkit"/>
+    <img src="https://skillicons.dev/icons?i=pycharm,webstorm,phpstorm,clion,visualstudio,figma,&perline=6" alt="Toolkit"/>
   </p>
 </div>
 
@@ -116,5 +116,5 @@ If you want to discuss a project, share an idea, or just talk about development:
 ---
 
 <div align="center">
-  <sub>Less talk, more building</sub>
+  <sub>·:* Less talk, more building *:·</sub>
 </div>
