@@ -78,7 +78,7 @@ repositories</a>
 
 <div align="center">
   <p>
-    <img src="https://skillicons.dev/icons?i=php,python,rust,kotlin,lua,cpp,js,html,css,mysql,sqlite,docker,git,github,cmake,visualstudio&perline=8" alt="Technologies"/>
+    <img src="https://skillicons.dev/icons?i=php,python,rust,kotlin,lua,cpp,js,html,css,mysql,sqlite,docker,git,github,cmake&perline=8" alt="Technologies"/>
   </p>
 </div>
 
@@ -89,11 +89,15 @@ repositories</a>
 
 ## `04` / tools I use
 
-**JetBrains:** PyCharm, WebStorm, PhpStorm, IntelliJ IDEA, YouTrack
+<div align="center">
+  <p>
+    <img src="https://skillicons.dev/icons?i=pycharm,intellij,webshorm,phpstorm,clion,rustrover,youtrack,visualatudio,figma,&perline=8" alt="Technologies"/>
+  </p>
+</div>
 
-**Other tools:** Visual Studio, Android Studio, Git, CMake
-
-**Main tools:** Explorer, Notepad++
+- **JetBrains:** PyCharm, WebStorm, PhpStorm, IntelliJ IDEA, CLion, RustRover, YouTrack
+- **Other tools:** Visual Studio, Android Studio, Git, CMake
+- **Main tools:** Explorer, Notepad++
 
 ## `05` / GitHub
 
