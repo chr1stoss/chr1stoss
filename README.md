@@ -1,17 +1,6 @@
 <div align="center">
   <h1>chr1stoss</h1>
   <img width="736" height="414" alt="1ff97fa63676efe77de32464dd244c09" src="https://github.com/user-attachments/assets/4603402c-726f-4814-858a-1366b7bee117" />
-  <p>
-    <a href="https://github.com/chr1stoss">
-      <img src="https://img.shields.io/badge/GitHub-chr1stoss-202020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
-    </a>
-    <a href="https://t.me/chr1stxss">
-      <img src="https://img.shields.io/badge/Telegram-contact-202020?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram contact"/>
-    </a>
-  </p>
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=chr1stoss&style=flat&color=555555&label=PROFILE+VIEWS" alt="Profile views"/>
-  </p>
 </div>
 
 
@@ -29,6 +18,17 @@
 └─                                                            ─┘
 ```
 
+  </p>
+  <p>
+    <a href="https://github.com/chr1stoss">
+      <img src="https://img.shields.io/badge/GitHub-chr1stoss-202020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+    </a>
+    <a href="https://t.me/chr1stxss">
+      <img src="https://img.shields.io/badge/Telegram-contact-202020?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram contact"/>
+    </a>
+  </p>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=chr1stoss&style=flat&color=555555&label=PROFILE+VIEWS" alt="Profile views"/>
   </p>
 </div>
 
