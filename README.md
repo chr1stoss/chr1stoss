@@ -1,11 +1,17 @@
 <div align="center">
   <h1>chr1stoss</h1>
-  <p>Independent developer · building things that solve real problems.</p>
+  <p>Independent developer · building things that solve real problems</p>
   <p>
-    <a href="https://github.com/chr1stoss">GitHub</a> ·
-    <a href="https://t.me/chr1stxss">Telegram</a>
+    <a href="https://github.com/chr1stoss">
+      <img src="https://img.shields.io/badge/GitHub-chr1stoss-202020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+    </a>
+    <a href="https://t.me/chr1stxss">
+      <img src="https://img.shields.io/badge/Telegram-contact-202020?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram contact"/>
+    </a>
   </p>
-  <img src="https://komarev.com/ghpvc/?username=chr1stoss&style=flat&color=555555&label=PROFILE+VIEWS" alt="Profile views" />
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=chr1stoss&style=flat&color=555555&label=PROFILE+VIEWS" alt="Profile views"/>
+  </p>
 </div>
 
 ```text
@@ -17,9 +23,12 @@
 
 ## `01` / about me
 
-I'm an independent developer interested in the whole process — from the first idea and architecture to implementation, deployment, and maintenance.
+I'm an independent developer interested in the whole process — from the first idea and architecture to implementation,
+deployment, and maintenance.
 
-Most of my work revolves around backend and web development, automation, Telegram applications, Android, and desktop tools. I enjoy building complete products, figuring out how their parts should communicate, and solving problems that appear along the way.
+Most of my work revolves around backend and web development, automation, Telegram applications, Android, and desktop
+tools. I enjoy building complete products, figuring out how their parts should communicate, and solving problems that
+appear along the way.
 
 I don't stick to one language or framework. The tool depends on the task.
 
@@ -60,7 +69,8 @@ I don't stick to one language or framework. The tool depends on the task.
   </tr>
 </table>
 
-More projects and experiments are available in my <a href="https://github.com/chr1stoss?tab=repositories">repositories</a>.
+More projects and experiments are available in my <a href="https://github.com/chr1stoss?tab=repositories">
+repositories</a>.
 
 ## `03` / technologies
 
