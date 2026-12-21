@@ -56,8 +56,10 @@ I don't stick to one language or framework. The tool depends on the task
     <td width="50%" valign="top">
       <h3><a href="https://github.com/chr1stoss/basalt-proxy-android">Basalt Proxy</a></h3>
       <p>An Android MTProto proxy client with a Rust core, WebSocket routing, connection fallback, and a native Jetpack Compose interface</p>
-      <sub>Rust · Kotlin · Android · Jetpack Compose</sub>
-      <p></p>
+      <div valign="bottom">
+        <sub>Rust · Kotlin · Android · Jetpack Compose</sub>
+        <p>&nbsp;</p>
+      </div>
     </td>
   </tr>
   <tr>
@@ -65,11 +67,13 @@ I don't stick to one language or framework. The tool depends on the task
       <h3><a href="https://github.com/chr1stoss/basalt-casino">Basalt Casino</a></h3>
       <p>A Telegram game bot featuring several games, demo and real modes, referrals, balance management, administration, and WebApp statistics</p>
       <sub>Python · aiogram 3 · SQLite · Docker</sub>
+      <p>&nbsp;</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/chr1stoss/basalt-cheats">Basalt Cheats</a></h3>
       <p>A multi-page digital storefront with product selection, modules and plans, checkout, and a Russian/English interface</p>
       <sub>PHP · MySQL · JavaScript · CSS</sub>
+      <p>&nbsp;</p>
     </td>
   </tr>
   <tr>
@@ -77,6 +81,7 @@ I don't stick to one language or framework. The tool depends on the task
       <h3><a href="https://github.com/chr1stoss/euphoria-skeet">Euphoria for Skeet</a></h3>
       <p>A modular Lua script suite with core and visual modules, UI controls, configuration import/export, and FFI integrations</p>
       <sub>Lua · Skeet API · FFI</sub>
+      <p>&nbsp;</p>
     </td>
   </tr>
 </table>
