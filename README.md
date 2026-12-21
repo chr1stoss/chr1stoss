@@ -119,6 +119,12 @@ repositories</a>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chr1stoss&layout=compact&hide_border=true&bg_color=00000000&title_color=cccccc&text_color=999999" alt="Most used languages" />
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="github-snake-dark.svg" />
+  </picture>
+</div>
+
 ## `06` / Contact
 
 If you want to discuss a project, share an idea, or just talk about development:
