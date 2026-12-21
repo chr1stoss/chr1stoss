@@ -32,7 +32,7 @@
   </p>
 </div>
 
-## `01` / about me
+## `01` / About me
 
 I'm an independent developer interested in the whole process — from the first idea and architecture to implementation,
 deployment, and maintenance
@@ -43,7 +43,7 @@ appear along the way
 
 I don't stick to one language or framework. The tool depends on the task
 
-## `02` / selected projects
+## `02` / Selected projects
 
 <table>
   <tr>
@@ -56,10 +56,8 @@ I don't stick to one language or framework. The tool depends on the task
     <td width="50%" valign="top">
       <h3><a href="https://github.com/chr1stoss/basalt-proxy-android">Basalt Proxy</a></h3>
       <p>An Android MTProto proxy client with a Rust core, WebSocket routing, connection fallback, and a native Jetpack Compose interface</p>
-      <div valign="bottom">
-        <sub>Rust · Kotlin · Android · Jetpack Compose</sub>
-        <p>&nbsp;</p>
-      </div>
+      <sub>Rust · Kotlin · Android · Jetpack Compose</sub>
+      <p>&nbsp;</p>
     </td>
   </tr>
   <tr>
@@ -89,7 +87,7 @@ I don't stick to one language or framework. The tool depends on the task
 More projects and experiments are available in my <a href="https://github.com/chr1stoss?tab=repositories">
 repositories</a>
 
-## `03` / technologies
+## `03` / Technologies
 
 <div align="center">
   <p>
@@ -102,7 +100,7 @@ repositories</a>
 - **Databases:** MySQL, SQLite
 - **Other:** Android, Telegram Bot API, Telegram Web Apps, Docker, CMake
 
-## `04` / tools I use
+## `04` / Tools I use
 
 <div align="center">
   <p>
@@ -121,7 +119,7 @@ repositories</a>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chr1stoss&layout=compact&hide_border=true&bg_color=00000000&title_color=cccccc&text_color=999999" alt="Most used languages" />
 </div>
 
-## `06` / contact
+## `06` / Contact
 
 If you want to discuss a project, share an idea, or just talk about development:
 
