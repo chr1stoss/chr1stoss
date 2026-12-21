@@ -76,9 +76,11 @@ repositories</a>
 
 ## `03` / technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,python,rust,kotlin,lua,cpp,js,html,css,mysql,sqlite,docker,git,github,cmake&perline=8" alt="Technologies"/>
-</p>
+<div align="center">
+  <p>
+    <img src="https://skillicons.dev/icons?i=php,python,rust,kotlin,lua,cpp,js,html,css,mysql,sqlite,docker,git,github,cmake,visualstudio&perline=8" alt="Technologies"/>
+  </p>
+</div>
 
 - **Languages:** PHP, Python, Rust, Kotlin, Lua, C++, JavaScript
 - **Web:** HTML, CSS, JavaScript, backend APIs
