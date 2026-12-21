@@ -13,7 +13,7 @@
 I write software, break things, fix them, and occasionally
 start another project before the previous one is finished
 
-   1337
+1337
    
 └─                                                            ─┘
 ```
