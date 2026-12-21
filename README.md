@@ -104,7 +104,7 @@ repositories</a>
 
 <div align="center">
   <p>
-    <img src="https://skillicons.dev/icons?i=pycharm,webstorm,phpstorm,clion,visualstudio,figma,&perline=7" alt="Toolkit"/>
+    <img src="https://skillicons.dev/icons?i=pycharm,webstorm,phpstorm,clion,visualstudio,figma&perline=7" alt="Toolkit"/>
   </p>
 </div>
 
