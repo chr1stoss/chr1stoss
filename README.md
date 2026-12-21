@@ -51,11 +51,13 @@ I don't stick to one language or framework. The tool depends on the task
       <h3><a href="https://github.com/chr1stoss/basalt-perfume">Basalt Perfume</a></h3>
       <p>A platform for perfume catalogs and price-list processing. Includes a web application, Telegram integration, product search, subscriptions, administration, and a background processing worker</p>
       <sub>PHP · Python · MySQL · JavaScript · Telegram WebApp</sub>
+      <sub></sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/chr1stoss/basalt-proxy-android">Basalt Proxy</a></h3>
       <p>An Android MTProto proxy client with a Rust core, WebSocket routing, connection fallback, and a native Jetpack Compose interface</p>
       <sub>Rust · Kotlin · Android · Jetpack Compose</sub>
+      <sub></sub>
     </td>
   </tr>
   <tr>
