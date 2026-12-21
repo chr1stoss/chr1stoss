@@ -78,12 +78,12 @@ repositories</a>
 
 <div align="center">
   <p>
-    <img src="https://skillicons.dev/icons?i=php,python,rust,kotlin,lua,cpp,js,html,css,mysql,sqlite,docker,git,github,cmake&perline=8" alt="Technologies"/>
+    <img src="https://skillicons.dev/icons?i=php,python,rust,kotlin,lua,cpp,js,html,css,mysql,sqlite,docker,git,github,cmake,nodejs&perline=8" alt="Technologies"/>
   </p>
 </div>
 
 - **Languages:** PHP, Python, Rust, Kotlin, Lua, C++, JavaScript
-- **Web:** HTML, CSS, JavaScript, backend APIs
+- **Web:** HTML, CSS, JavaScript, Node.js, another backend APIs
 - **Databases:** MySQL, SQLite
 - **Other:** Android, Telegram Bot API, Telegram Web Apps, Docker, CMake
 
@@ -91,12 +91,12 @@ repositories</a>
 
 <div align="center">
   <p>
-    <img src="https://skillicons.dev/icons?i=pycharm,intellij,webshorm,phpstorm,clion,rustrover,youtrack,visualatudio,figma,&perline=8" alt="Technologies"/>
+    <img src="https://skillicons.dev/icons?i=pycharm,webstorm,phpstorm,clion,visualstudio,figma,&perline=4" alt="Toolkit"/>
   </p>
 </div>
 
 - **JetBrains:** PyCharm, WebStorm, PhpStorm, IntelliJ IDEA, CLion, RustRover, YouTrack
-- **Other tools:** Visual Studio, Android Studio, Git, CMake
+- **Other tools:** Visual Studio, Android Studio, Git, CMake, Figma
 - **Main tools:** Explorer, Notepad++
 
 ## `05` / GitHub
