@@ -76,13 +76,13 @@ I don't stick to one language or framework. The tool depends on the task
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/chr1stoss/latency-cs2">Euphoria for Skeet</a></h3>
+      <h3><a href="https://github.com/chr1stoss/latency-cs2">Latency CS2</a></h3>
       <p>A system for artificially delaying client packets before sending them to the Counter-Strike 2 game server. Also, ping spoofing in Scoreboard (Local)</p>
       <sub>C++ · Lua · FFI</sub>
       <p>&nbsp;</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/chr1stoss/penetration-cs2">Euphoria for Skeet</a></h3>
+      <h3><a href="https://github.com/chr1stoss/penetration-cs2">Penetration CS2</a></h3>
       <p>Penetration detection system for Counter‑Strike 2</p>
       <sub>C++ · Lua · FFI</sub>
       <p>&nbsp;</p>
