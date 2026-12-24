@@ -75,6 +75,20 @@ I don't stick to one language or framework. The tool depends on the task
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/chr1stoss/latency-cs2">Euphoria for Skeet</a></h3>
+      <p>A system for artificially delaying client packets before sending them to the Counter-Strike 2 game server. Also, ping spoofing in Scoreboard (Local)</p>
+      <sub>C++ · Lua · FFI</sub>
+      <p>&nbsp;</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/chr1stoss/penetration-cs2">Euphoria for Skeet</a></h3>
+      <p>Penetration detection system for Counter‑Strike 2</p>
+      <sub>C++ · Lua · FFI</sub>
+      <p>&nbsp;</p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/chr1stoss/euphoria-skeet">Euphoria for Skeet</a></h3>
       <p>A modular Lua script suite with core and visual modules, UI controls, configuration import/export, and FFI integrations</p>
