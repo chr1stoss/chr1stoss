@@ -129,7 +129,7 @@ repositories</a>
 ## `05` / GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chr1stoss&show_icons=true&hide_border=true&bg_color=00000000&title_color=cccccc&text_color=999999&icon_color=aaaaaa" alt="GitHub statistics" />
+  <!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=chr1stoss&show_icons=true&hide_border=true&bg_color=00000000&title_color=cccccc&text_color=999999&icon_color=aaaaaa" alt="GitHub statistics" /> -->
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chr1stoss&layout=compact&hide_border=true&bg_color=00000000&title_color=cccccc&text_color=999999" alt="Most used languages" />
 </div>
 
